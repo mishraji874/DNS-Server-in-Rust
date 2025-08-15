@@ -1,4 +1,4 @@
-# 🌐 DNS Server
+# 🌐 DNS Server in Rust
 
 A simple, fast, and lightweight DNS server implementation written in Rust using the `trust-dns-server` library.
 
