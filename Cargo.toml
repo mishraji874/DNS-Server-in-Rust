@@ -6,3 +6,7 @@ edition = "2024"
 [dependencies]
 tokio = { version = "1", features = ["full"] }
 trust-dns-server = "0.20"
+
+[dev-dependencies]
+tokio-test = "0.4"
+trust-dns-client = "0.20"
